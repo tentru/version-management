@@ -5,68 +5,68 @@
     "": {
       "name": "dapp",
       "dependencies": {
-        "@astrojs/check": "latest",
-        "@astrojs/netlify": "latest",
-        "@astrojs/react": "latest",
-        "@creit.tech/sorobandomains-sdk": "latest",
-        "@creit.tech/stellar-wallets-kit": "latest",
-        "@ipld/dag-ucan": "latest",
-        "@nanostores/react": "latest",
-        "@noble/curves": "latest",
-        "@stellar/stellar-sdk": "latest",
-        "@stellar/stellar-xdr-json": "latest",
-        "@storacha/client": "latest",
-        "@ucanto/core": "latest",
-        "@web3-storage/access": "latest",
-        "astro": "latest",
-        "astro-seo": "latest",
-        "axios": "latest",
-        "buffer": "latest",
-        "classnames": "latest",
-        "d3-array": "latest",
-        "d3-color": "latest",
-        "d3-format": "latest",
-        "d3-interpolate": "latest",
-        "d3-path": "latest",
-        "d3-scale": "latest",
-        "d3-shape": "latest",
-        "d3-time": "latest",
-        "d3-time-format": "latest",
-        "dompurify": "latest",
-        "github-markdown-css": "latest",
-        "internmap": "latest",
-        "ipfs-car": "latest",
-        "js-sha3": "latest",
-        "lossless-json": "latest",
-        "markdown-to-jsx": "latest",
-        "multiformats": "latest",
-        "nanostores": "latest",
-        "react": "latest",
-        "react-dom": "latest",
-        "react18-json-view": "latest",
-        "recharts": "latest",
-        "toml": "latest",
-        "typescript": "latest",
+        "@astrojs/check": "^0.9.6",
+        "@astrojs/netlify": "6.6.3",
+        "@astrojs/react": "4.4.2",
+        "@creit.tech/sorobandomains-sdk": "^0.1.6",
+        "@creit.tech/stellar-wallets-kit": "^1.9.5",
+        "@ipld/dag-ucan": "^3.4.5",
+        "@nanostores/react": "^1.0.0",
+        "@noble/curves": "^2.0.1",
+        "@stellar/stellar-sdk": "^14.4.2",
+        "@stellar/stellar-xdr-json": "^23.0.0",
+        "@storacha/client": "^2.0.7",
+        "@ucanto/core": "^10.4.6",
+        "@web3-storage/access": "^20.3.0",
+        "astro": "^5.16.6",
+        "astro-seo": "^0.8.4",
+        "axios": "^1.13.2",
+        "buffer": "^6.0.3",
+        "classnames": "^2.5.1",
+        "d3-array": "^3.2.4",
+        "d3-color": "^3.1.0",
+        "d3-format": "^3.1.0",
+        "d3-interpolate": "^3.0.1",
+        "d3-path": "^3.1.0",
+        "d3-scale": "^4.0.2",
+        "d3-shape": "^3.2.0",
+        "d3-time": "^3.1.0",
+        "d3-time-format": "^4.1.0",
+        "dompurify": "^3.3.1",
+        "github-markdown-css": "^5.8.1",
+        "internmap": "^2.0.3",
+        "ipfs-car": "^3.1.0",
+        "js-sha3": "^0.9.3",
+        "lossless-json": "^4.3.0",
+        "markdown-to-jsx": "^9.5.0",
+        "multiformats": "^13.4.2",
+        "nanostores": "^1.1.0",
+        "react": "^19.2.3",
+        "react-dom": "^19.2.3",
+        "react18-json-view": "^0.2.9",
+        "recharts": "^3.6.0",
+        "toml": "^3.0.0",
+        "typescript": "^5.9.3",
       },
       "devDependencies": {
-        "@eslint/js": "latest",
-        "@playwright/test": "latest",
-        "@tailwindcss/postcss": "latest",
-        "@typescript-eslint/eslint-plugin": "latest",
-        "@typescript-eslint/parser": "latest",
-        "@web3-storage/w3cli": "latest",
-        "autoprefixer": "latest",
-        "dotenv": "latest",
-        "eslint": "latest",
-        "eslint-plugin-react": "latest",
-        "glob": "latest",
-        "lighthouse": "latest",
-        "postcss": "latest",
-        "prettier": "latest",
-        "prettier-plugin-astro": "latest",
-        "tailwindcss": "latest",
-        "ts-prune": "latest",
-        "zod": "latest",
+        "@eslint/js": "^9.39.2",
+        "@playwright/test": "^1.57.0",
+        "@tailwindcss/postcss": "^4.1.18",
+        "@typescript-eslint/eslint-plugin": "^8.50.0",
+        "@typescript-eslint/parser": "^8.50.0",
+        "@web3-storage/w3cli": "^7.12.0",
+        "autoprefixer": "^10.4.23",
+        "dotenv": "^17.2.3",
+        "eslint": "^9.39.2",
+        "eslint-plugin-react": "^7.37.5",
+        "glob": "^13.0.0",
+        "lighthouse": "^13.0.1",
+        "postcss": "^8.5.6",
+        "prettier": "^3.7.4",
+        "prettier-plugin-astro": "^0.14.1",
+        "tailwindcss": "^4.1.18",
+        "ts-prune": "^0.10.3",
+        "zod": "^4.2.1",
       },
     },
     "packages/tansu": {
@@ -898,21 +898,21 @@
 
     "@stellar/stellar-xdr-json": ["@stellar/stellar-xdr-json@23.0.0", "", {}, "sha512-0jxWuaSZY5VfogL9YMPhjxBM7a3jwTQfSCzFUy0lkSoPrl5cNxhzx854+iidNY2Xu3pFB8x61XZ1wJapu7OHMA=="],
 
-    "@storacha/access": ["@storacha/access@1.6.4", "", { "dependencies": { "@ipld/car": "^5.4.0", "@ipld/dag-ucan": "^3.4.5", "@scure/bip39": "^1.2.1", "@storacha/capabilities": "^1.12.0", "@storacha/did-mailto": "^1.0.2", "@storacha/one-webcrypto": "^1.0.1", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/principal": "^9.0.3", "@ucanto/transport": "^9.2.1", "@ucanto/validator": "^10.0.1", "bigint-mod-arith": "^3.1.2", "conf": "11.0.2", "multiformats": "^13.3.6", "p-defer": "^4.0.0", "type-fest": "^4.9.0", "uint8arrays": "^5.1.0" } }, "sha512-yhTevN9dGx9y9cnubzpQOGXyTL0C3aAkPRVo2hIdHUXGvJpYF4ZK1s8fcUJo+l2m6GsjxIaxlYRYJZdTyRAwxA=="],
+    "@storacha/access": ["@storacha/access@1.6.7", "", { "dependencies": { "@ipld/car": "^5.4.0", "@ipld/dag-ucan": "^3.4.5", "@scure/bip39": "^1.2.1", "@storacha/capabilities": "^2.2.0", "@storacha/did-mailto": "^1.0.2", "@storacha/one-webcrypto": "^1.0.1", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/principal": "^9.0.3", "@ucanto/transport": "^9.2.1", "@ucanto/validator": "^10.0.1", "bigint-mod-arith": "^3.1.2", "conf": "11.0.2", "multiformats": "^13.3.6", "p-defer": "^4.0.0", "type-fest": "^4.9.0", "uint8arrays": "^5.1.0" } }, "sha512-Ft+RIdsPffj69OsAZB3vdhRefEYW+BBFdfFcxaX+kS4QfUdnV14BIVfhfF5W/CYO0jIbtct0WXx6bwrPm0c08g=="],
 
-    "@storacha/blob-index": ["@storacha/blob-index@1.2.4", "", { "dependencies": { "@ipld/dag-cbor": "^9.0.6", "@storacha/capabilities": "^1.12.0", "@storacha/one-webcrypto": "^1.0.1", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "carstream": "^2.1.0", "multiformats": "^13.3.6", "sade": "^1.8.1", "uint8arrays": "^5.0.3" }, "bin": { "blob-index": "src/bin.js" } }, "sha512-N30A3rgVXrXlrW0ofF9NCam+fNgVFzfMqGXtV6fZy7VmV4Ytl9gbibvFAEHLa15LYDv5oDVoyuviqL84W9slig=="],
+    "@storacha/blob-index": ["@storacha/blob-index@1.2.7", "", { "dependencies": { "@ipld/dag-cbor": "^9.0.6", "@storacha/capabilities": "^2.2.0", "@storacha/one-webcrypto": "^1.0.1", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "carstream": "^2.1.0", "multiformats": "^13.3.6", "sade": "^1.8.1", "uint8arrays": "^5.0.3" }, "bin": { "blob-index": "src/bin.js" } }, "sha512-P9ssOhAuC+tCiU5QwA33wsVjUHknHW9lB3M2A6agEg6Biui4Oakf909DZ9NyCrZvOOLrifi8PbB9xfSBKiF0Hw=="],
 
-    "@storacha/capabilities": ["@storacha/capabilities@1.12.0", "", { "dependencies": { "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/principal": "^9.0.3", "@ucanto/transport": "^9.2.1", "@ucanto/validator": "^10.0.1", "@web3-storage/data-segment": "^5.2.0", "multiformats": "^13.3.6" } }, "sha512-d4YTllc9eoe/aZU8OCMszJgSnNHsXWpUNHRVlU+u3BDVCTqN6SZHEqR7HhYpr9IDC+pOz/f6nOj5iICiH3t77g=="],
+    "@storacha/capabilities": ["@storacha/capabilities@2.2.0", "", { "dependencies": { "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/principal": "^9.0.3", "@ucanto/transport": "^9.2.1", "@ucanto/validator": "^10.0.1", "@web3-storage/data-segment": "^5.2.0", "multiformats": "^13.3.6" } }, "sha512-xXXdwNkwWqMliR43PO+D58NqNnJ6b8bGmJ3NuFxkr0AjdQTuMjHK0woLRX+n7DKhDWDyKA2NOy3pdXlrXWTuQQ=="],
 
-    "@storacha/client": ["@storacha/client@1.8.26", "", { "dependencies": { "@ipld/dag-ucan": "^3.4.5", "@storacha/access": "^1.6.4", "@storacha/blob-index": "^1.2.4", "@storacha/capabilities": "^1.12.0", "@storacha/did-mailto": "^1.0.2", "@storacha/filecoin-client": "^1.0.15", "@storacha/upload-client": "^1.3.6", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/principal": "^9.0.3", "@ucanto/transport": "^9.2.1", "environment": "^1.1.0" } }, "sha512-rH7kRqlhoOMsMU6C87fBGBBDodusGDNhPON+4lpS+IXpzreCT/RCxMknuBUr4tqx8oQ9N0vxylcTxOGkBo/Zjg=="],
+    "@storacha/client": ["@storacha/client@2.0.7", "", { "dependencies": { "@ipld/dag-ucan": "^3.4.5", "@storacha/access": "^1.6.7", "@storacha/blob-index": "^1.2.7", "@storacha/capabilities": "^2.2.0", "@storacha/did-mailto": "^1.0.2", "@storacha/filecoin-client": "^1.0.18", "@storacha/upload-client": "^1.3.9", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/principal": "^9.0.3", "@ucanto/transport": "^9.2.1", "environment": "^1.1.0" } }, "sha512-NBpBXBNPRIeN5m1EoLR6enEBLPbQspukLdbgif9Flo6BOidbfzgNZ0C7ANX5xSaaw5UxTwCiVugHgxSlxmaeVg=="],
 
     "@storacha/did-mailto": ["@storacha/did-mailto@1.0.2", "", {}, "sha512-0ee1t15yG4xdyIYz2iL+wP06VnGQf8zJ/xpszjf4sdP2sTgAVzx92LfEgHcuIbFF4sabcJXzHFAcMi8l8u64Mg=="],
 
-    "@storacha/filecoin-client": ["@storacha/filecoin-client@1.0.15", "", { "dependencies": { "@ipld/dag-ucan": "^3.4.5", "@storacha/capabilities": "^1.12.0", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/transport": "^9.2.1" } }, "sha512-VO/QdK4rIyX46YFThm3itR8JmpZ1YznJpb/+9DjH1zbKuIMl+f2w7d+v8YFacYJzgniVuexn2sCNjQmNMogbUg=="],
+    "@storacha/filecoin-client": ["@storacha/filecoin-client@1.0.18", "", { "dependencies": { "@ipld/dag-ucan": "^3.4.5", "@storacha/capabilities": "^2.2.0", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/transport": "^9.2.1" } }, "sha512-xyKWUSWoJ4nmPIobRqueLo0hXQzC37N6/AFvFQt4CP0NEVoezijX006hWylymo/nHbJKRiC5t6T1OTM1Cxg44g=="],
 
     "@storacha/one-webcrypto": ["@storacha/one-webcrypto@1.0.1", "", {}, "sha512-bD+vWmcgsEBqU0Dz04BR43SA03bBoLTAY29vaKasY9Oe8cb6XIP0/vkm0OS2UwKC13c8uRgFW4rjJUgDCNLejQ=="],
 
-    "@storacha/upload-client": ["@storacha/upload-client@1.3.6", "", { "dependencies": { "@ipld/car": "^5.2.2", "@ipld/dag-cbor": "^9.0.6", "@ipld/dag-ucan": "^3.4.5", "@ipld/unixfs": "^3.0.0", "@storacha/blob-index": "^1.2.4", "@storacha/capabilities": "^1.12.0", "@storacha/filecoin-client": "^1.0.15", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/transport": "^9.2.1", "@web3-storage/data-segment": "^5.1.0", "ipfs-utils": "^9.0.14", "multiformats": "^13.3.6", "p-retry": "^5.1.2", "varint": "^6.0.0" } }, "sha512-4q30A+2wEOuaKO9lS8XIXUYa/b5pHuwYG0wvgKtgE2Vjn89qwNia6HtLCdtl9jph9oF8ieupqKIyZxN37rHUmg=="],
+    "@storacha/upload-client": ["@storacha/upload-client@1.3.9", "", { "dependencies": { "@ipld/car": "^5.2.2", "@ipld/dag-cbor": "^9.0.6", "@ipld/dag-ucan": "^3.4.5", "@ipld/unixfs": "^3.0.0", "@storacha/blob-index": "^1.2.7", "@storacha/capabilities": "^2.2.0", "@storacha/filecoin-client": "^1.0.18", "@ucanto/client": "^9.0.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "@ucanto/transport": "^9.2.1", "@web3-storage/data-segment": "^5.1.0", "ipfs-utils": "^9.0.14", "multiformats": "^13.3.6", "p-retry": "^5.1.2", "varint": "^6.0.0" } }, "sha512-4QKjkjq3ajGzybUlf0wOmQaYrxuq0Im/5mgb8WrD2KDCJTsQiYTSZgtZ9SX1FLPGKDyauOr5p9qaVf/mBN91IA=="],
 
     "@swc/helpers": ["@swc/helpers@0.5.17", "", { "dependencies": { "tslib": "^2.8.0" } }, "sha512-5IKx/Y13RsYd+sauPb2x+U/xZikHjolzfuDgTAl/Tdf3Q8rslRvC19NKDLgAJQ6wsqADk10ntlv08nPFw/gO/A=="],
 
@@ -3712,17 +3712,11 @@
 
     "@storacha/access/@ucanto/validator": ["@ucanto/validator@10.0.1", "", { "dependencies": { "@ipld/car": "^5.4.0", "@ipld/dag-cbor": "^9.2.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-J1/2NAfvs55CxDEuHKMTjoLgoVrFqBbZqErYwL7TDx8Pu2V9sv7rc2wZS5dRxcM1VCEzHXY3SWeLOJuH8VgKrw=="],
 
-    "@storacha/access/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
-
-    "@storacha/blob-index/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
-
     "@storacha/capabilities/@ucanto/principal": ["@ucanto/principal@9.0.3", "", { "dependencies": { "@ipld/dag-ucan": "^3.4.5", "@noble/curves": "^1.2.0", "@noble/ed25519": "^1.7.3", "@noble/hashes": "^1.3.2", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1", "one-webcrypto": "^1.0.3" } }, "sha512-MFLvckOpQA46VSeLWyB7xCysL+ub5vnbCEtHbWhNE3qkzeo14v4wSThd60odPhxj83QXrzbveiebp0gcaEvXJg=="],
 
     "@storacha/capabilities/@ucanto/transport": ["@ucanto/transport@9.2.1", "", { "dependencies": { "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1" } }, "sha512-/Dhr+2vjpGO5GTKsSl8XcPQFtFdZvIA9Yk/yzzY9DHFsdI+tXrUjLWYwXcidx8EIdx5Xd9oitF4wodIZuiW8GQ=="],
 
     "@storacha/capabilities/@ucanto/validator": ["@ucanto/validator@10.0.1", "", { "dependencies": { "@ipld/car": "^5.4.0", "@ipld/dag-cbor": "^9.2.2", "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-J1/2NAfvs55CxDEuHKMTjoLgoVrFqBbZqErYwL7TDx8Pu2V9sv7rc2wZS5dRxcM1VCEzHXY3SWeLOJuH8VgKrw=="],
-
-    "@storacha/capabilities/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@storacha/client/@ucanto/client": ["@ucanto/client@9.0.2", "", { "dependencies": { "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1" } }, "sha512-XbG8rw/fc1hPSFKDQ/z1NpIuc4Lm79J4NWbP+dedvDnb5LmOBMHE8bjjEPD4xGO2eh6fWQSZ4YTYk5wjkLz+3Q=="],
 
@@ -3737,8 +3731,6 @@
     "@storacha/upload-client/@ucanto/client": ["@ucanto/client@9.0.2", "", { "dependencies": { "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1" } }, "sha512-XbG8rw/fc1hPSFKDQ/z1NpIuc4Lm79J4NWbP+dedvDnb5LmOBMHE8bjjEPD4xGO2eh6fWQSZ4YTYk5wjkLz+3Q=="],
 
     "@storacha/upload-client/@ucanto/transport": ["@ucanto/transport@9.2.1", "", { "dependencies": { "@ucanto/core": "^10.4.5", "@ucanto/interface": "^11.0.1" } }, "sha512-/Dhr+2vjpGO5GTKsSl8XcPQFtFdZvIA9Yk/yzzY9DHFsdI+tXrUjLWYwXcidx8EIdx5Xd9oitF4wodIZuiW8GQ=="],
-
-    "@storacha/upload-client/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@tailwindcss/oxide-wasm32-wasi/@emnapi/core": ["@emnapi/core@1.7.1", "", { "dependencies": { "@emnapi/wasi-threads": "1.1.0", "tslib": "^2.4.0" }, "bundled": true }, "sha512-o1uhUASyo921r2XtHYOHy7gdkGLge8ghBEQHMWmyJFoXlpU58kIrhhN3w26lpQb6dspetweapMn2CSNwQ8I4wg=="],
 
@@ -4430,17 +4422,25 @@
 
     "@storacha/access/@ucanto/principal/@noble/hashes": ["@noble/hashes@1.8.0", "", {}, "sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A=="],
 
+    "@storacha/access/@ucanto/principal/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
     "@storacha/access/@ucanto/transport/@ucanto/core": ["@ucanto/core@10.4.5", "", { "dependencies": { "@ipld/car": "^5.1.0", "@ipld/dag-cbor": "^9.0.0", "@ipld/dag-ucan": "^3.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-NKVgAFjpPu1QFyKjYHlaeJbSvst3oA79S7XNSFFQGhNKhGJ45ro67Fa5zxdy5jlU5jhSox3+T81VsmsszfBRYw=="],
 
     "@storacha/access/@ucanto/validator/@ucanto/core": ["@ucanto/core@10.4.5", "", { "dependencies": { "@ipld/car": "^5.1.0", "@ipld/dag-cbor": "^9.0.0", "@ipld/dag-ucan": "^3.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-NKVgAFjpPu1QFyKjYHlaeJbSvst3oA79S7XNSFFQGhNKhGJ45ro67Fa5zxdy5jlU5jhSox3+T81VsmsszfBRYw=="],
+
+    "@storacha/access/@ucanto/validator/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@storacha/capabilities/@ucanto/principal/@noble/curves": ["@noble/curves@1.9.7", "", { "dependencies": { "@noble/hashes": "1.8.0" } }, "sha512-gbKGcRUYIjA3/zCCNaWDciTMFI0dCkvou3TL8Zmy5Nc7sJ47a0jtOeZoTaMxkuqRo9cRhjOdZJXegxYE5FN/xw=="],
 
     "@storacha/capabilities/@ucanto/principal/@noble/hashes": ["@noble/hashes@1.8.0", "", {}, "sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A=="],
 
+    "@storacha/capabilities/@ucanto/principal/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
     "@storacha/capabilities/@ucanto/transport/@ucanto/core": ["@ucanto/core@10.4.5", "", { "dependencies": { "@ipld/car": "^5.1.0", "@ipld/dag-cbor": "^9.0.0", "@ipld/dag-ucan": "^3.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-NKVgAFjpPu1QFyKjYHlaeJbSvst3oA79S7XNSFFQGhNKhGJ45ro67Fa5zxdy5jlU5jhSox3+T81VsmsszfBRYw=="],
 
     "@storacha/capabilities/@ucanto/validator/@ucanto/core": ["@ucanto/core@10.4.5", "", { "dependencies": { "@ipld/car": "^5.1.0", "@ipld/dag-cbor": "^9.0.0", "@ipld/dag-ucan": "^3.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-NKVgAFjpPu1QFyKjYHlaeJbSvst3oA79S7XNSFFQGhNKhGJ45ro67Fa5zxdy5jlU5jhSox3+T81VsmsszfBRYw=="],
+
+    "@storacha/capabilities/@ucanto/validator/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@storacha/client/@ucanto/client/@ucanto/core": ["@ucanto/core@10.4.5", "", { "dependencies": { "@ipld/car": "^5.1.0", "@ipld/dag-cbor": "^9.0.0", "@ipld/dag-ucan": "^3.4.5", "@ucanto/interface": "^11.0.1", "multiformats": "^13.3.1" } }, "sha512-NKVgAFjpPu1QFyKjYHlaeJbSvst3oA79S7XNSFFQGhNKhGJ45ro67Fa5zxdy5jlU5jhSox3+T81VsmsszfBRYw=="],
 
@@ -4674,6 +4674,12 @@
 
     "@stellar/stellar-sdk/@stellar/stellar-base/@noble/curves/@noble/hashes": ["@noble/hashes@1.8.0", "", {}, "sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A=="],
 
+    "@storacha/access/@ucanto/client/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
+    "@storacha/access/@ucanto/transport/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
+    "@storacha/capabilities/@ucanto/transport/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
     "@storacha/client/@ucanto/client/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@storacha/client/@ucanto/transport/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
@@ -4681,6 +4687,10 @@
     "@storacha/filecoin-client/@ucanto/client/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@storacha/filecoin-client/@ucanto/transport/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
+    "@storacha/upload-client/@ucanto/client/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
+
+    "@storacha/upload-client/@ucanto/transport/@ucanto/core/multiformats": ["multiformats@13.4.1", "", {}, "sha512-VqO6OSvLrFVAYYjgsr8tyv62/rCQhPgsZUXLTqoFLSgdkgiUYKYeArbt1uWLlEpkjxQe+P0+sHlbPEte1Bi06Q=="],
 
     "@vercel/nft/glob/minimatch/brace-expansion": ["brace-expansion@2.0.2", "", { "dependencies": { "balanced-match": "^1.0.0" } }, "sha512-Jt0vHyM+jmUBqojB7E1NIYadt0vI0Qxjxd2TErW94wDz+E2LAm5vKMXXwg6ZZBTHPuUlDgQHKXvjGBdfcF1ZDQ=="],
 
